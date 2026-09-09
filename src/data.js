@@ -1,6 +1,5 @@
-// ─────────────────────────────────────────────────────────────
-// Edit this file to update all portfolio content in one place.
-// ─────────────────────────────────────────────────────────────
+
+import formImage from "./assets/form.png";
 
 export const profile = {
   name: "Ajay Kumar",
@@ -133,13 +132,15 @@ export const highlights = [
 
 export const blogPosts = [
   {
-    title: "Refactoring Legacy Components into Reusable React Modules",
+    title: "Client-Side Form Validation in JavaScript",
+    subtitle: "Build reliable forms with clear, user-friendly validation",
     excerpt:
-      "Notes from breaking down a large legacy codebase into small, reusable React components — how I approached splitting logic, cutting bundle size, and keeping cross-browser behavior consistent along the way.",
+      "A practical guide to client-side form validation in JavaScript — covering name, email, password, and phone field checks with clean, reusable code.",
+    image: formImage,
     date: "2026-06-12",
     tag: "React",
     readTime: "5 min read",
-    url: "#",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7501954661168414720/",
   },
   {
     title: "Building a REST API with Node.js, Express & MongoDB",
